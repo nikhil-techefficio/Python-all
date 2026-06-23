@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% block title %}Home | Moksha{% endblock %}
+
+<h1>Posts</h1>
+
+<div class="posts">
+    {% for post in posts %}
+        <div class="card">
+            <h3>{{ post.title }}</h3>
+            <p>{{ post.body }}</p>
+            <small>User: {{ post.userId }} | ID: {{ post.id }}</small>
+        </div>
+    {% endfor %}
+</div>
+
+{% endblock %}
